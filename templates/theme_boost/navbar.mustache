@@ -2,6 +2,21 @@
     @template theme_meutema/theme_boost/navbar
 
     Custom top navigation bar with logo and header info.
+
+    Example context (json):
+    {
+        "sitename": "Meu Moodle",
+        "config": {
+            "homeurl": "http://localhost/"
+        },
+        "output": {
+            "custom_theme_data": {
+                "haslogo": false,
+                "logourl": "",
+                "headerinfo": "Plataforma de Ensino Online"
+            }
+        }
+    }
 }}
 <nav class="navbar fixed-top navbar-light bg-white navbar-expand meutema-navbar" aria-label="{{#str}}sitemenubar, admin{{/str}}">
     <button class="navbar-toggler aabtn d-block d-md-none px-1 my-1 border-0" data-toggler="drawers" data-action="toggle" data-target="theme_boost-drawers-primary">
