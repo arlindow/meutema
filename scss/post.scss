@@ -1,0 +1,48 @@
+// Estilos do cabeçalho customizado.
+.meutema-navbar {
+    border-bottom: 3px solid #1e40af;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+
+    .meutema-header-logo {
+        max-height: 40px;
+        width: auto;
+        object-fit: contain;
+    }
+
+    .meutema-header-info {
+        font-size: 0.85rem;
+        color: #475569;
+        font-weight: 500;
+    }
+}
+
+// Estilos do rodapé customizado.
+.meutema-footer {
+    background-color: #0f172a;
+    color: #e2e8f0;
+
+    a {
+        color: #93c5fd;
+    }
+
+    .meutema-footer-logo {
+        max-height: 48px;
+        width: auto;
+        object-fit: contain;
+    }
+
+    .meutema-footer-text {
+        font-size: 0.9rem;
+        color: #cbd5e1;
+    }
+
+    .meutema-footer-contact {
+        font-size: 0.9rem;
+        font-weight: 600;
+        color: #f8fafc;
+    }
+
+    .meutema-footer-divider {
+        border-color: rgba(255, 255, 255, 0.12);
+    }
+}

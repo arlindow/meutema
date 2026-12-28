@@ -1,0 +1,44 @@
+{{!
+    @template theme_meutema/theme_boost/footer
+
+    Custom page footer with logo and institutional info.
+}}
+<footer id="page-footer" class="meutema-footer mt-auto">
+    <div class="container-fluid py-4">
+        {{#output.custom_theme_data}}
+        <div class="row align-items-center">
+            <div class="col-md-4 mb-3 mb-md-0 d-flex align-items-center">
+                {{#haslogo}}
+                    <img src="{{{ logourl }}}" class="meutema-footer-logo mr-3" alt="{{ sitename }}">
+                {{/haslogo}}
+                {{^haslogo}}
+                    <strong class="h5 mb-0">{{ sitename }}</strong>
+                {{/haslogo}}
+            </div>
+            <div class="col-md-5 mb-3 mb-md-0">
+                {{#footerinfo}}
+                    <p class="mb-0 meutema-footer-text">{{ footerinfo }}</p>
+                {{/footerinfo}}
+            </div>
+            <div class="col-md-3 text-md-right">
+                {{#footercontact}}
+                    <div class="meutema-footer-contact">{{ footercontact }}</div>
+                {{/footercontact}}
+            </div>
+        </div>
+        {{/output.custom_theme_data}}
+
+        <hr class="meutema-footer-divider my-3">
+
+        <div class="d-flex flex-wrap justify-content-between align-items-center small">
+            <div>{{{ output.login_info }}}</div>
+            <div>{{{ output.standard_footer_html }}}</div>
+        </div>
+
+        <div class="footer-content-debugging mt-2">
+            {{{ output.debug_footer_html }}}
+        </div>
+    </div>
+</footer>
+
+{{{ output.standard_end_of_body_html }}}
