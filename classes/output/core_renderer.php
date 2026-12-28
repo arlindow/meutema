@@ -26,13 +26,10 @@ namespace theme_meutema\output;
 
 use theme_config;
 
-defined('MOODLE_INTERNAL') || die();
-
 /**
  * Custom core renderer for theme_meutema.
  */
 class core_renderer extends \theme_boost\output\core_renderer {
-
     /**
      * Returns custom header and footer data for Mustache templates.
      *
@@ -51,4 +48,3 @@ class core_renderer extends \theme_boost\output\core_renderer {
         ];
     }
 }
-

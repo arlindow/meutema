@@ -22,8 +22,6 @@
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
 
-defined('MOODLE_INTERNAL') || die();
-
 /**
  * Returns the main SCSS content for the theme.
  *
@@ -67,4 +65,3 @@ function theme_meutema_pluginfile($course, $cm, $context, $filearea, $args, $for
 
     send_file_not_found();
 }
-

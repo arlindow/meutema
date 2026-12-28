@@ -16,9 +16,9 @@
 
 /**
  * Theme Configuration for theme_meutema.
- * 
+ *
  * @package    theme_meutema
- * @copyright  2026 Arlindo Wilson 
+ * @copyright  2026 Arlindo Wilson
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
 
@@ -35,6 +35,6 @@ $THEME->requiredblocks = '';
 $THEME->addblockposition = BLOCK_ADDBLOCK_POSITION_FLATNAV;
 $THEME->haseditswitches = true;
 $THEME->usescourseindex = true;
-$THEME->scss = function($theme) {
+$THEME->scss = function ($theme) {
     return theme_meutema_get_main_scss_content($theme);
 };

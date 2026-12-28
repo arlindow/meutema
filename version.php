@@ -14,9 +14,9 @@
 // You should have received a copy of the GNU General Public License
 // along with Moodle.  If not, see <http://www.gnu.org/licenses/>.
 
-/** 
+/**
  * Version metadata for theme_meutema
- * 
+ *
  * @package    theme_meutema
  * @copyright  2026 Arlindo Wilson <arlindowilsonaws@gmail.com>
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
@@ -30,5 +30,4 @@ $plugin->maturity = MATURITY_STABLE;
 $plugin->release = '1.0.0';
 $plugin->dependencies = [
     'theme_boost' => 2024100700, // Dependência do tema Boost.
-];  
-
+];
