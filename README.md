@@ -64,6 +64,35 @@ Após a instalação, acesse **Administração do site > Aparência > Temas > Co
 - **Estilos:** edite `scss/post.scss` e limpe os caches de tema no Moodle (**Administração do site > Desenvolvimento > Limpar caches**).
 - **Templates:** ajuste `templates/theme_boost/navbar.mustache` e `templates/theme_boost/footer.mustache`.
 
+## Versionamento e releases
+
+Este projeto segue o **Versionamento Semântico (SemVer)** no formato `vMAJOR.MINOR.PATCH`:
+
+- **PATCH (`v1.0.1`):** correções de bugs, ajustes de estilo/lint (`phpcs`, `mustache`), CI ou documentação, sem novas funcionalidades.
+- **MINOR (`v1.1.0`):** adição de novas funcionalidades mantendo compatibilidade com a versão anterior.
+- **MAJOR (`v2.0.0`):** mudanças incompatíveis com versões anteriores (*breaking changes*).
+
+Evite mover ou sobrescrever tags já publicadas.
+
+### Como publicar uma nova versão
+
+1. Atualize os metadados em `version.php` mantendo o plugin sincronizado com a tag:
+   ```php
+   $plugin->version = 2026122800; // Formato YYYYMMDDXX (sempre maior que a versão anterior).
+   $plugin->release = '1.0.1';    // Mesma versão da tag, sem o prefixo "v".
+   ```
+2. Faça o commit na branch `main`:
+   ```bash
+   git add version.php
+   git commit -m "chore(release): bump version to 1.0.1"
+   ```
+3. Crie a tag anotada e envie para o repositório remoto:
+   ```bash
+   git tag -a v1.0.1 -m "Release v1.0.1"
+   git push origin main
+   git push origin v1.0.1
+   ```
+
 ## Licença
 
 Distribuído sob a licença **GNU GPL v3 ou posterior** (`http://www.gnu.org/copyleft/gpl.html`).
